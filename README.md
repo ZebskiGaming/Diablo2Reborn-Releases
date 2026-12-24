@@ -2,7 +2,7 @@
 
 **Get the launcher:** [Releases → Latest](https://github.com/ZebskiGaming/Diablo2Reborn-Releases/releases/latest) (download `RebornLauncher.exe`)  ·  **Discord:** https://discord.gg/wrDD6afkjf
 
-> **Pre-alpha:** Reborn is in active development. Expect rough edges, and please report anything odd on Discord.
+> **Alpha:** every class has had its rework, and the first season is on its way. Reborn is still growing, so please report anything odd on Discord.
 
 ## Mission statement
 
@@ -16,18 +16,29 @@ Reborn is, and always will be, free. No pay-to-win, no shortcuts for sale. Just 
 
 *Requires your own legitimate copy of Diablo II and Lord of Destruction. Reborn runs on game version 1.13c.*
 
+## Season of the Hunt
+
+Reborn's first season starts in **January 2027**, together with a ladder reset. The exact date will be announced on Discord.
+
+Every game picks one farm area as the hunting ground. Kill enough monsters there and one elite becomes the **Quarry**. In Hell it drops **Hunter's Trophies**, and ten of them make **The Huntsman's Mark**, a unique small charm with a bonus to one of your class's endgame skills. On the realm the Hunt is for ladder characters. In single player and open play it's already on.
+
 ## Features at a glance
 
-- **Class reworks** that bring forgotten skills back to life, with more to come.
+- **All seven classes changed:** forgotten skills brought back to life, new builds, and brand-new skills such as Raise Skeleton Archer and Wake of Firestorm.
+- **Uniques and sets worth wearing:** nearly every underused unique and every set but one has been improved.
 - **Endgame maps:** map items in four tiers that open their own areas, with modifiers, rewards and map bosses. Some say not every map can be found on the ground.
+- **More places to farm:** side areas are farming zones at level 45, 68 and 85 in Normal, Nightmare and Hell.
 - **A bigger stash and inventory:** a tabbed stash with five tabs shared by your whole account plus Currency and Gems tabs, two extra inventory bags, and a charm inventory where charms do their work.
 - **Empower and Corrupt** your best items with the Angelic Quill and Hellforged Horn.
+- **Melee splash** on every melee weapon, and mercenaries with new skills and auras.
 - **A loot filter** with styled labels, drop sounds and automap markers, and filters you can write yourself.
 - **Sharper, smoother graphics** (D2GL) and **widescreen up to 1068×600**, approved on the Reborn realm.
 - **Quality of life:** Ctrl+click quick-move, gold auto-pickup, stat roll ranges on hover, purple uniques, and a Show Items toggle.
 - **A closed realm** (characters saved on the server, every game players 8) and **open play**.
 - **The Reborn launcher:** one-click install from your own Diablo II, one-click updates, and a ready check that fixes common problems.
 - **A better Battle.net lobby:** Create and Join Game remember your last game and count it up (BaalRun09 becomes BaalRun10), and a Normal / Nightmare / Hell button filters the game list.
+
+**Want the full list?** The [Alpha v11 release notes](https://github.com/ZebskiGaming/Diablo2Reborn-Releases/releases/tag/alpha-v11) cover everything Reborn has changed so far, class by class.
 
 ---
 
@@ -63,6 +74,7 @@ The Reborn launcher sets everything up for you. It copies your own Diablo II int
 ## Inventory and stash
 
 - **Inventory:** four buttons right of your gold switch between **Main**, **Bag 2**, **Bag 3** and **Charms**. Small, Large and Grand Charms only give their stats in Charms; anywhere else they're just carried. Picked-up items fill Main, then Bag 2, then Bag 3 (never Charms); charms go to Charms first.
+- **Unique charms** (Annihilus, Hellfire Torch, Gheed's Fortune, The Huntsman's Mark): carry, store and trade as many as you like, but only one of each gives its stats.
 - **Stash:** the buttons under the stash pick a tab. Your own tab belongs to that character. The five shared tabs, **Currency** and **Gems** are shared by every character on your account (softcore and hardcore, ladder and non-ladder are kept apart). Currency and Gems hold up to 999 of each.
 - **Ctrl+click** moves an item between your inventory and the stash or cube, into the bag that's open.
 - Only one game at a time can use an account's shared tabs. If another of your characters is still in a game, the game tells you; your own tab still works.
