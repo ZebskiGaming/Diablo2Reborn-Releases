@@ -2,7 +2,7 @@
 
 **Get the launcher:** [Releases → Latest](https://github.com/ZebskiGaming/Diablo2Reborn-Releases/releases/latest) (download `RebornLauncher.exe`)  ·  **Discord:** https://discord.gg/wrDD6afkjf
 
-> **Alpha:** every class has had its rework, and the first season is on its way. Reborn is still growing, so please report anything odd on Discord.
+> **Alpha:** every class has had its rework, and the first season starts January 1, 2027. Reborn is still growing, so please report anything odd on Discord.
 
 ## Mission statement
 
@@ -18,7 +18,7 @@ Reborn is, and always will be, free. No pay-to-win, no shortcuts for sale. Just 
 
 ## Season of the Hunt
 
-Reborn's first season starts in **January 2027**, together with a ladder reset. The exact date will be announced on Discord.
+Reborn's first season starts **January 1, 2027 at midnight Eastern**, and Ladder opens with it. Characters made before then are non-ladder, so make your season character after it opens.
 
 Every game picks one farm area as the hunting ground. Kill enough monsters there and one elite becomes the **Quarry**. In Hell it drops **Hunter's Trophies**, and ten of them make **The Huntsman's Mark**, a unique small charm with a bonus to one of your class's endgame skills. On the realm the Hunt is for ladder characters. In single player and open play it's already on.
 
@@ -36,6 +36,7 @@ Every game picks one farm area as the hunting ground. Kill enough monsters there
 - **Quality of life:** Ctrl+click quick-move, gold auto-pickup, stat roll ranges on hover, purple uniques, and a Show Items toggle.
 - **A closed realm** (characters saved on the server, every game players 8) and **open play**.
 - **The Reborn launcher:** one-click install from your own Diablo II, one-click updates, and a ready check that fixes common problems.
+- **Global chat linked with Discord:** type `//g` and a message on the realm to talk to everyone online and on our Discord.
 - **A better Battle.net lobby:** Create and Join Game remember your last game and count it up (BaalRun09 becomes BaalRun10), and a Normal / Nightmare / Hell button filters the game list.
 
 **Want the full list?** The [Alpha v11 release notes](https://github.com/ZebskiGaming/Diablo2Reborn-Releases/releases/tag/alpha-v11) cover everything Reborn has changed so far, class by class.
